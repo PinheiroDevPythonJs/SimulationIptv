@@ -63,7 +63,7 @@ const IptvTsPlayer = ({ urlIptvOriginal }) => {
                 </div>
             )}
 
-            {/* 3. A TAG VIDEO COM OS DETETORES INTELIGENTES */}
+            { /* 3. A TAG VIDEO COM OS DETETORES INTELIGENTES */ }
             <video
                 ref={videoRef}
                 controls
