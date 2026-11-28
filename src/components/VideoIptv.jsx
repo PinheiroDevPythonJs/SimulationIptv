@@ -14,7 +14,7 @@ const IptvTsPlayer = ({ urlIptvOriginal }) => {
         // Quando a URL muda, voltamos a mostrar o "A carregar..."
         setIsBuffering(true);
 
-        const proxyUrl = `https://serveriptv-h90h.onrender.com/stream?url=${encodeURIComponent(urlIptvOriginal)}`;
+        const proxyUrl = `${import.meta.env.VITE_API}/stream?url=${encodeURIComponent(urlIptvOriginal)}`;
 
         if (mpegts.getFeatureList().mseLivePlayback) {
             playerRef.current = mpegts.createPlayer(
@@ -63,7 +63,7 @@ const IptvTsPlayer = ({ urlIptvOriginal }) => {
                 </div>
             )}
 
-            { /* 3. A TAG VIDEO COM OS DETETORES INTELIGENTES */ }
+            {/* 3. A TAG VIDEO COM OS DETETORES INTELIGENTES */}
             <video
                 ref={videoRef}
                 controls
